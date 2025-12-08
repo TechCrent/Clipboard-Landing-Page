@@ -31,4 +31,9 @@
   --font-bai-jam-light: Bai-Jam-light, "sans-serif";
   --font-bai-jam-medium: Bai-Jam-medium, "sans-serif";
   --font-bai-jam-semibold: Bai-Jam-semibold, "sans-serif";
+
+  --color-footer: #f5f6f8;
+  --color-logo: #26b39d;
+  --color-title: #4a535a;
+  --color-texts: #c3c7c9;
 }
