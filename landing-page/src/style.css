@@ -1,1 +1,34 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: Bai-Jam;
+  src: url("../public/assets/font/BaiJamjuree-Regular.ttf");
+}
+
+@font-face {
+  font-family: Bai-Jam-bold;
+  src: url("../public/assets/font/BaiJamjuree-Bold.ttf");
+}
+
+@font-face {
+  font-family: Bai-Jam-light;
+  src: url("../public/assets/font/BaiJamjuree-Light.ttf");
+}
+
+@font-face {
+  font-family: Bai-Jam-medium;
+  src: url("../public/assets/font/BaiJamjuree-Medium.ttf");
+}
+
+@font-face {
+  font-family: Bai-Jam-semibold;
+  src: url("../public/assets/font/BaiJamjuree-SemiBold.ttf");
+}
+
+@theme {
+  --font-bai-jam: Bai-Jam, "sans-serif";
+  --font-bai-jam-bold: Bai-Jam-bold, "sans-serif";
+  --font-bai-jam-light: Bai-Jam-light, "sans-serif";
+  --font-bai-jam-medium: Bai-Jam-medium, "sans-serif";
+  --font-bai-jam-semibold: Bai-Jam-semibold, "sans-serif";
+}
